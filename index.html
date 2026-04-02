@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartCart Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-container" id="login-box">
+    <div class="login-card">
+        <h1>🛒 SmartCart</h1>
+        <p>Premium Electronics Store</p>
+
+        <input id="username" placeholder="Username">
+        <input id="password" type="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+        <p id="error" style="color:red;"></p>
+    </div>
+</div>
+
+<!-- MAIN -->
+<div id="main" style="display:none;">
+
+<nav>
+    <h2>⚡ Electronics Store</h2>
+    <input type="text" id="search" placeholder="Search..." onkeyup="searchProduct()">
+    <div>
+        ❤️ Wishlist (<span id="wish-count">0</span>) |
+        🛒 Cart (<span id="cart-count">0</span>)
+    </div>
+</nav>
+
+<h2 id="welcome" style="text-align:center;"></h2>
+
+<div class="grid" id="products"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>         
